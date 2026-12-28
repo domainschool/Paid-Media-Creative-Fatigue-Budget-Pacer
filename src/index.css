@@ -1,0 +1,115 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Space Grotesk", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-canvas: #FFFDF0;
+  --color-sidebar: #FFF4B8;
+  --color-card: #FFFFFF;
+  --color-ink: #0A0A0A;
+  --color-ink-secondary: #262626;
+  --color-ink-muted: #525252;
+
+  --color-brand-primary: #FF2E93;
+  --color-brand-secondary: #C4F82A;
+  --color-brand-tertiary: #8B5CF6;
+
+  --color-signal-success: #C4F82A;
+  --color-signal-warning: #FFD60A;
+  --color-signal-destructive: #FF3B30;
+  --color-signal-info: #38BDF8;
+}
+
+@layer base {
+  * {
+    border-radius: 0px !important;
+    box-sizing: border-box;
+  }
+
+  html,
+  body {
+    background-color: #FFFDF0;
+    color: #0A0A0A;
+    font-family: "Space Grotesk", system-ui, -apple-system, sans-serif;
+    font-size: 14px;
+    line-height: 1.5;
+  }
+}
+
+/* Neo-Brutalist Hard Offset Shadows & Mechanical Press Physics */
+.neo-card {
+  background-color: #FFFFFF;
+  border: 2.5px solid #0A0A0A;
+  box-shadow: 4px 4px 0px 0px #0A0A0A;
+}
+
+.neo-card-lg {
+  background-color: #FFFFFF;
+  border: 2.5px solid #0A0A0A;
+  box-shadow: 5px 5px 0px 0px #0A0A0A;
+}
+
+.neo-btn {
+  border: 2.5px solid #0A0A0A;
+  box-shadow: 3px 3px 0px 0px #0A0A0A;
+  transition: transform 90ms ease, box-shadow 90ms ease, background-color 90ms ease;
+}
+
+.neo-btn:hover:not(:disabled) {
+  transform: translate(-2px, -2px);
+  box-shadow: 5px 5px 0px 0px #0A0A0A;
+}
+
+.neo-btn:active:not(:disabled) {
+  transform: translate(3px, 3px);
+  box-shadow: 0px 0px 0px 0px #0A0A0A;
+}
+
+.neo-btn:disabled {
+  background-color: #E5E5E5;
+  color: #525252;
+  border-style: dashed;
+  box-shadow: none;
+  cursor: not-allowed;
+}
+
+/* Tactile Neo-Brutalist Range Slider */
+input[type="range"].neo-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 14px;
+  background: #FFFDF0;
+  border: 2px solid #0A0A0A;
+  outline: none;
+  cursor: pointer;
+}
+
+input[type="range"].neo-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 22px;
+  height: 22px;
+  background: #FF2E93;
+  border: 2.5px solid #0A0A0A;
+  box-shadow: 2px 2px 0px 0px #0A0A0A;
+  cursor: pointer;
+  transition: transform 80ms ease, box-shadow 80ms ease;
+}
+
+input[type="range"].neo-slider::-webkit-slider-thumb:hover {
+  transform: translate(-1px, -1px);
+  box-shadow: 3px 3px 0px 0px #0A0A0A;
+}
+
+input[type="range"].neo-slider::-moz-range-thumb {
+  width: 22px;
+  height: 22px;
+  background: #FF2E93;
+  border: 2.5px solid #0A0A0A;
+  border-radius: 0px;
+  box-shadow: 2px 2px 0px 0px #0A0A0A;
+  cursor: pointer;
+}
+
